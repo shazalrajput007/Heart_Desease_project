@@ -1,0 +1,12 @@
+# Ignore virtual environments
+.venv/
+env/
+
+# Ignore cached files
+__pycache__/
+
+# Ignore secret keys and passwords
+.env
+
+# Ignore large datasets
+*.csv
